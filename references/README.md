@@ -65,3 +65,112 @@ fixed positions when changing months.
 
 Follow-up: remove the bottom Cancel button, leaving Generate Report as the only
 footer action. Keep the existing close button at the top.
+
+## Christmas pixel art assets — December 1, 2026
+
+The user supplied these eleven pixel art screenshots for the Christmas theme.
+Remove their backgrounds and prepare transparent assets while preserving each
+original design, pixel art style, and internal white details. The untouched
+screenshots below are visual references for the asset preparation request.
+
+- [Gift](christmas/originals/gift.png)
+- [Wreath](christmas/originals/wreath.png)
+- [Cocoa mug](christmas/originals/cocoa-mug.png)
+- [Gingerbread](christmas/originals/gingerbread.png)
+- [Snow globe](christmas/originals/snow-globe.png)
+- [Stocking](christmas/originals/stocking.png)
+- [Christmas tree](christmas/originals/christmas-tree.png)
+- [Snowman](christmas/originals/snowman.png)
+- [Reindeer](christmas/originals/reindeer.png)
+- [Santa](christmas/originals/santa.png)
+- [Candy canes](christmas/originals/candy-canes.png)
+
+Prepared outputs:
+
+- [Light/dark transparency preview](christmas/christmas-assets-preview.png)
+- [Application assets and sprite-sheet guide](../client/src/assets/christmas/README.md)
+- [Background-extraction prompts](../output/imagegen/christmas/prompts.md)
+
+## Christmas knit patterns — December 1, 2026
+
+The user supplied two knit-pattern screenshots and requested that their patterns
+be extrapolated into the Christmas theme:
+
+- Navy and ivory Nordic knit: stepped diamond rosettes, eight-point snowflakes,
+  and alternating light and dark bands. Original supplied path:
+  `/Users/stephenturney/Desktop/Screenshot 2026-12-01 at 4.09.25 PM.png`
+  (the source file was no longer available on disk when archiving references).
+- [Red and ivory Fair Isle reference](christmas/patterns/red-ivory-knit-reference.png):
+  repeating snowflakes, stepped zigzags, checker stitches, and tiny snow dots.
+
+Use crisp square-grid motifs in seamless SVG patterns, with navy/ivory bands on
+member cards and routine panels and a red/ivory home banner. Keep text and
+interactive controls on solid surfaces. The source SVGs live in
+`client/src/assets/christmas/knit-navy.svg` and `knit-red.svg`.
+
+## Christmas snowy landscape — December 1, 2026
+
+The user requested a reimagined Christmas theme: keep the snowflake as the
+Settings button and create a snowy field with Santa flying with his reindeer
+in the background. Use the existing Christmas pixel-art assets and create new
+art as needed, matching the cozy landscape style of the Thanksgiving theme.
+This direction replaces the knit-heavy banner and panel treatment above.
+
+- [Thanksgiving landscape style reference](../client/src/assets/thanksgiving/autumn-background.png)
+- [Existing Christmas sprite references](christmas/christmas-assets-preview.png)
+- [Generated snowy Christmas landscape](../output/imagegen/christmas/winter-background.png)
+- [Final prompt, reference roles, and generation method](../output/imagegen/christmas/winter-landscape-prompt.md)
+
+The banner remains artwork only. Santa and the reindeer stay together in the
+center of the sky so they remain visible on phones. The app uses snowy blue
+surfaces, a navy top bar, cranberry and evergreen accents, and the original
+Christmas sprites on member cards and routine panels. The existing snowflake
+Settings control and selectable theme behavior are preserved.
+
+### Character refinement
+
+The user approved the house, trees, snowy field, sky, presents, and fence, but
+felt Santa, the reindeer, and the snowman looked too AI-created. Preserve the
+landscape while giving those characters simpler, deliberately drawn pixel-art
+shapes, clearer faces and anatomy, limited shading, and individual poses.
+Use the supplied original Santa, reindeer, and snowman screenshots as character
+style references. This request applies to the landscape characters; keep the
+existing snowflake Settings button.
+
+- [Character revision prompt and original sprite references](../output/imagegen/christmas/winter-character-refinement-prompt.md)
+- [Landscape with refined characters](../client/src/assets/christmas/winter-background-v2.png)
+
+### Santa's driving pose and moon
+
+The user said the refined characters looked better and requested that Santa face
+right toward the reindeer while driving, rather than facing the viewer and
+waving. Add a moon in the sky behind Santa, preserving the snowy landscape and
+the simpler pixel-art character style.
+
+- [Landscape with driving Santa and moon](../client/src/assets/christmas/winter-background-v3.png)
+- [Santa and moon revision prompt](../output/imagegen/christmas/winter-santa-moon-prompt.md)
+
+### Larger yellow moon and grazing deer
+
+The user first requested a moon about three times larger in diameter and
+yellower, behind Santa and the sleigh, plus two deer grazing in the snowy field.
+The next refinement enlarged the moon a little more again (about 20–25%) and
+centers it behind Santa, the sleigh, and all three flying reindeer as one whole
+group. Make the two grazing deer much smaller, with simpler coarse pixel shapes,
+farther away near the distant tree line, leaving the foreground snowy field
+open. Retain Santa's driving pose and the established winter landscape.
+
+- [Landscape with larger moon and grazing deer](../client/src/assets/christmas/winter-background-v4.png)
+- [Larger moon and field deer revision prompt](../output/imagegen/christmas/winter-large-moon-deer-prompt.md)
+
+### More distant Santa and smaller moon
+
+The user requested that Santa appear farther back in the background, like the
+grazing deer, and that the moon be a little smaller. Reduce the whole flight—
+Santa, the sleigh, and all three flying reindeer—to about 45% of its previous
+size while retaining the forward-driving pose. Reduce the warm yellow moon
+by about 20%, keeping it centered behind the whole flying group. Preserve the
+two distant grazing deer and the established scenery.
+
+- [Current landscape with distant Santa and smaller moon](../client/src/assets/christmas/winter-background-v5.png)
+- [Distant flight revision prompt](../output/imagegen/christmas/winter-distant-flight-prompt.md)

@@ -1,0 +1,269 @@
+{
+  "version": 1,
+  "theme": "christmas",
+  "transparent": true,
+  "cellWidth": 320,
+  "cellHeight": 320,
+  "sheet": {
+    "file": "christmas-sprites.png",
+    "width": 1280,
+    "height": 960,
+    "columns": 4,
+    "rows": 3
+  },
+  "assets": [
+    {
+      "id": "gift",
+      "label": "Gift",
+      "file": "gift.png",
+      "width": 320,
+      "height": 320,
+      "bytes": 42193,
+      "column": 0,
+      "row": 0,
+      "frame": {
+        "x": 0,
+        "y": 0,
+        "width": 320,
+        "height": 320
+      },
+      "contentBounds": {
+        "x": 28,
+        "y": 16,
+        "width": 263,
+        "height": 288
+      },
+      "reference": "../../../../references/christmas/originals/gift.png"
+    },
+    {
+      "id": "wreath",
+      "label": "Wreath",
+      "file": "wreath.png",
+      "width": 320,
+      "height": 320,
+      "bytes": 29322,
+      "column": 1,
+      "row": 0,
+      "frame": {
+        "x": 320,
+        "y": 0,
+        "width": 320,
+        "height": 320
+      },
+      "contentBounds": {
+        "x": 28,
+        "y": 16,
+        "width": 264,
+        "height": 288
+      },
+      "reference": "../../../../references/christmas/originals/wreath.png"
+    },
+    {
+      "id": "cocoa-mug",
+      "label": "Hot cocoa",
+      "file": "cocoa-mug.png",
+      "width": 320,
+      "height": 320,
+      "bytes": 33080,
+      "column": 2,
+      "row": 0,
+      "frame": {
+        "x": 640,
+        "y": 0,
+        "width": 320,
+        "height": 320
+      },
+      "contentBounds": {
+        "x": 26,
+        "y": 16,
+        "width": 268,
+        "height": 288
+      },
+      "reference": "../../../../references/christmas/originals/cocoa-mug.png"
+    },
+    {
+      "id": "gingerbread",
+      "label": "Gingerbread",
+      "file": "gingerbread.png",
+      "width": 320,
+      "height": 320,
+      "bytes": 31505,
+      "column": 3,
+      "row": 0,
+      "frame": {
+        "x": 960,
+        "y": 0,
+        "width": 320,
+        "height": 320
+      },
+      "contentBounds": {
+        "x": 33,
+        "y": 16,
+        "width": 254,
+        "height": 288
+      },
+      "reference": "../../../../references/christmas/originals/gingerbread.png"
+    },
+    {
+      "id": "snow-globe",
+      "label": "Snow globe",
+      "file": "snow-globe.png",
+      "width": 320,
+      "height": 320,
+      "bytes": 34655,
+      "column": 0,
+      "row": 1,
+      "frame": {
+        "x": 0,
+        "y": 320,
+        "width": 320,
+        "height": 320
+      },
+      "contentBounds": {
+        "x": 31,
+        "y": 16,
+        "width": 258,
+        "height": 288
+      },
+      "reference": "../../../../references/christmas/originals/snow-globe.png"
+    },
+    {
+      "id": "stocking",
+      "label": "Stocking",
+      "file": "stocking.png",
+      "width": 320,
+      "height": 320,
+      "bytes": 31990,
+      "column": 1,
+      "row": 1,
+      "frame": {
+        "x": 320,
+        "y": 320,
+        "width": 320,
+        "height": 320
+      },
+      "contentBounds": {
+        "x": 41,
+        "y": 16,
+        "width": 238,
+        "height": 288
+      },
+      "reference": "../../../../references/christmas/originals/stocking.png"
+    },
+    {
+      "id": "christmas-tree",
+      "label": "Christmas tree",
+      "file": "christmas-tree.png",
+      "width": 320,
+      "height": 320,
+      "bytes": 26257,
+      "column": 2,
+      "row": 1,
+      "frame": {
+        "x": 640,
+        "y": 320,
+        "width": 320,
+        "height": 320
+      },
+      "contentBounds": {
+        "x": 41,
+        "y": 16,
+        "width": 238,
+        "height": 288
+      },
+      "reference": "../../../../references/christmas/originals/christmas-tree.png"
+    },
+    {
+      "id": "snowman",
+      "label": "Snowman",
+      "file": "snowman.png",
+      "width": 320,
+      "height": 320,
+      "bytes": 25817,
+      "column": 3,
+      "row": 1,
+      "frame": {
+        "x": 960,
+        "y": 320,
+        "width": 320,
+        "height": 320
+      },
+      "contentBounds": {
+        "x": 31,
+        "y": 16,
+        "width": 258,
+        "height": 288
+      },
+      "reference": "../../../../references/christmas/originals/snowman.png"
+    },
+    {
+      "id": "reindeer",
+      "label": "Reindeer",
+      "file": "reindeer.png",
+      "width": 320,
+      "height": 320,
+      "bytes": 30185,
+      "column": 0,
+      "row": 2,
+      "frame": {
+        "x": 0,
+        "y": 640,
+        "width": 320,
+        "height": 320
+      },
+      "contentBounds": {
+        "x": 22,
+        "y": 16,
+        "width": 276,
+        "height": 288
+      },
+      "reference": "../../../../references/christmas/originals/reindeer.png"
+    },
+    {
+      "id": "santa",
+      "label": "Santa",
+      "file": "santa.png",
+      "width": 320,
+      "height": 320,
+      "bytes": 33566,
+      "column": 1,
+      "row": 2,
+      "frame": {
+        "x": 320,
+        "y": 640,
+        "width": 320,
+        "height": 320
+      },
+      "contentBounds": {
+        "x": 33,
+        "y": 16,
+        "width": 253,
+        "height": 288
+      },
+      "reference": "../../../../references/christmas/originals/santa.png"
+    },
+    {
+      "id": "candy-canes",
+      "label": "Candy canes",
+      "file": "candy-canes.png",
+      "width": 320,
+      "height": 320,
+      "bytes": 19954,
+      "column": 2,
+      "row": 2,
+      "frame": {
+        "x": 640,
+        "y": 640,
+        "width": 320,
+        "height": 320
+      },
+      "contentBounds": {
+        "x": 20,
+        "y": 16,
+        "width": 280,
+        "height": 288
+      },
+      "reference": "../../../../references/christmas/originals/candy-canes.png"
+    }
+  ]
+}

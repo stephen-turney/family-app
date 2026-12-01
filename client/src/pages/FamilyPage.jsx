@@ -48,6 +48,7 @@ function ThemeCard() {
             <option value="default">Default</option>
             <option value="spooky">Spooky</option>
             <option value="thanksgiving">Thanksgiving</option>
+            <option value="christmas">Christmas</option>
           </select>
         </div>
       </div>

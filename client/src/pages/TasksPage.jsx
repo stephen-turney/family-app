@@ -21,6 +21,7 @@ import { isUploadedImage, resolveCompletedIcon, resolveIcon } from '../lib/taskI
 import { memberColor } from '../lib/theme.js';
 import { useTheme } from '../components/ThemeProvider.jsx';
 import ThanksgivingSprite from '../components/ThanksgivingSprite.jsx';
+import ChristmasSprite from '../components/ChristmasSprite.jsx';
 
 function TaskPicture({ picture }) {
   return isUploadedImage(picture) ? <img src={picture} alt="" /> : picture;
@@ -47,9 +48,9 @@ function shiftDate(iso, days) {
 // Keep the familiar sun/moon pictures. Blocks always render, even when empty — a checklist a kid
 // reads every day should keep the same shape.
 const BLOCKS = [
-  { key: 'morning', label: 'Morning', article: 'a', icon: '🌤️', tint: '#aab8d6', spookyTint: '#FF7518', harvestTint: '#E3B650', harvestArt: 'corn' },
-  { key: 'afternoon', label: 'Afternoon', article: 'an', icon: '☀️', tint: '#aec4a3', spookyTint: '#9370DB', harvestTint: '#B9BE7A', harvestArt: 'leaves' },
-  { key: 'evening', label: 'Evening', article: 'an', icon: '🌙', tint: '#9cb0c9', spookyTint: '#2E8B57', harvestTint: '#CB8A60', harvestArt: 'acorn' },
+  { key: 'morning', label: 'Morning', article: 'a', icon: '🌤️', tint: '#aab8d6', spookyTint: '#FF7518', harvestTint: '#E3B650', harvestArt: 'corn', christmasArt: 'gift' },
+  { key: 'afternoon', label: 'Afternoon', article: 'an', icon: '☀️', tint: '#aec4a3', spookyTint: '#9370DB', harvestTint: '#B9BE7A', harvestArt: 'leaves', christmasArt: 'christmas-tree' },
+  { key: 'evening', label: 'Evening', article: 'an', icon: '🌙', tint: '#9cb0c9', spookyTint: '#2E8B57', harvestTint: '#CB8A60', harvestArt: 'acorn', christmasArt: 'cocoa-mug' },
 ];
 
 const CELEBRATION_PARTICLES = [
@@ -100,7 +101,7 @@ function rowsInDragOrder(rows, routineId, dragDisplayOrder) {
 // Serves both /tasks (everyone, side by side) and /tasks/:memberId (one person,
 // linked from the home page tiles).
 export default function TasksPage() {
-  const { theme, isSpooky, isThanksgiving } = useTheme();
+  const { theme, isSpooky, isThanksgiving, isChristmas } = useTheme();
   const { memberId } = useParams();
   const [searchParams] = useSearchParams();
   const focusId = memberId ? Number(memberId) : null;
@@ -912,6 +913,7 @@ export default function TasksPage() {
                       <span className="block-icon" aria-hidden="true">{block.icon}</span>
                       <span className="block-label">{block.label}</span>
                       {isThanksgiving && <ThanksgivingSprite name={block.harvestArt} className="block-harvest-art" />}
+                      {isChristmas && <ChristmasSprite name={block.christmasArt} className="block-christmas-art" />}
                     </div>
 
                     <div className="block-body">

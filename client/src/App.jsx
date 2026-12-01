@@ -12,7 +12,7 @@ import ThanksgivingSprite from './components/ThanksgivingSprite.jsx';
 
 export default function App() {
   const { data: settings } = useSettings();
-  const { isSpooky, isThanksgiving } = useTheme();
+  const { isSpooky, isThanksgiving, isChristmas } = useTheme();
   const brand = pluralizeFamily(settings?.family_name) || 'Family Hub';
   const navigate = useNavigate();
 
@@ -52,6 +52,7 @@ export default function App() {
           </span>
         </span>}
         {isThanksgiving && <span className="harvest-season-label">Give Thanks</span>}
+        {isChristmas && <span className="christmas-season-label">Merry Christmas</span>}
         {/* Icon only, hard right, in the space the date used to hold. */}
         <NavLink
           to="/settings"
@@ -59,7 +60,13 @@ export default function App() {
           title="Settings"
           aria-label="Settings"
         >
-          {isSpooky ? <img className="nav-skull-art" src={screamingSkull} alt="" aria-hidden="true" /> : <span aria-hidden="true">⚙️</span>}
+          {isSpooky ? (
+            <img className="nav-skull-art" src={screamingSkull} alt="" aria-hidden="true" />
+          ) : isChristmas ? (
+            <span className="settings-snowflake" aria-hidden="true">❄</span>
+          ) : (
+            <span aria-hidden="true">⚙️</span>
+          )}
         </NavLink>
       </header>
 

@@ -1,0 +1,153 @@
+/* Winter colours and crisp pixel-art decorations echo the snowy countryside.
+   Ordinary backgrounds and sprite sheets also work on the iOS 10 wall tablet. */
+:root[data-theme="christmas"] {
+  color-scheme: light;
+  --bg: #eaf1f7;
+  --panel: #fbfdff;
+  --panel-2: #dde8f0;
+  --text: #20364b;
+  --muted: #52697b;
+  --border: #c2d2df;
+  --accent: #a93247;
+  --accent-soft: #f8e8ec;
+  --good: #28705a;
+  --danger: #a3263e;
+  --shadow: 0 3px 0 #ccdce7, 0 8px 20px rgba(24, 50, 77, .07);
+  --radius: 10px;
+}
+
+:root[data-theme="christmas"] body { background: var(--bg); }
+:root[data-theme="christmas"] .topbar {
+  color: #f4f8ff; background: #192e4a;
+  border-bottom: 3px solid #a9c5d8;
+  box-shadow: 0 2px 0 #d8e5ef;
+}
+:root[data-theme="christmas"] .brand { font-weight: 800; }
+:root[data-theme="christmas"] a.brand:hover { color: #f1d59a; opacity: 1; }
+.settings-snowflake { color: #f4f8ff; font-size: 34px; line-height: 1; }
+.christmas-season-label {
+  color: #f1d59a; font: 700 12px 'Courier New', monospace;
+  letter-spacing: .13em; text-transform: uppercase; white-space: nowrap;
+}
+:root[data-theme="christmas"] .nav-gear { opacity: 1; }
+:root[data-theme="christmas"] .nav-gear:hover,
+:root[data-theme="christmas"] .nav-gear.active { background: #334d6a; }
+
+/* Artwork only. Its central sleigh remains in view in the narrower phone crop. */
+.christmas-welcome {
+  max-width: 860px; height: 286px; margin: 0 auto 24px;
+  overflow: hidden; border: 2px solid #a9c5d8; border-radius: 10px;
+  background: #283e60; box-shadow: var(--shadow);
+}
+.christmas-welcome-art {
+  display: block; width: 100%; height: 100%; object-fit: cover;
+  object-position: center; image-rendering: pixelated;
+}
+.christmas-sprite {
+  display: inline-block; width: 56px; height: 56px; flex-shrink: 0;
+  background-size: 400% 300%; background-repeat: no-repeat;
+  image-rendering: pixelated; pointer-events: none;
+}
+
+:root[data-theme="christmas"] .home-tile {
+  position: relative; border: 2px solid var(--border); border-top: 3px solid #adc8d9;
+}
+:root[data-theme="christmas"] .home-tile:hover {
+  border-color: #6f9bb6;
+  box-shadow: 0 4px 0 #c4d8e6, 0 12px 24px rgba(24, 50, 77, .12);
+}
+.christmas-sprite.home-christmas-art {
+  position: absolute; top: 10px; right: 10px; width: 58px; height: 58px;
+}
+:root[data-theme="christmas"] .home-avatar,
+:root[data-theme="christmas"] .checklist-avatar { box-shadow: 0 0 0 5px #e4edf4; }
+:root[data-theme="christmas"] .home-name { color: #20364b; }
+:root[data-theme="christmas"] .card { border-top: 3px solid #adc8d9; }
+:root[data-theme="christmas"] .daynav-btn {
+  color: var(--accent); background: var(--panel); border-color: #b7ccdc;
+  border-radius: 8px; box-shadow: 0 2px 0 #ccdce7;
+}
+:root[data-theme="christmas"] .daynav-btn:hover { background: var(--accent-soft); border-color: var(--accent); }
+:root[data-theme="christmas"] .daynav-tag { color: #fff; background: #28705a; }
+:root[data-theme="christmas"] .btn.ghost.daynav-jump { padding: 0; border: none; background: transparent; }
+:root[data-theme="christmas"] .progress { background: #dce7ee; border-radius: 5px; }
+
+/* Snowy panels retain the checklist's existing task-aligned geometry. */
+:root[data-theme="christmas"] .block-panel {
+  position: relative; border: 1px solid #bfd3e1;
+  background-color: #deebf3 !important;
+  box-shadow: inset 0 -3px 0 #c0d6e5;
+}
+:root[data-theme="christmas"] .block-panel::before {
+  content: ''; position: absolute; top: 12px; left: 15px; width: 3px; height: 3px;
+  background: #fbfdff; box-shadow: 18px 6px #fbfdff, 7px 26px #fbfdff, 40px 16px #fbfdff;
+  pointer-events: none;
+}
+:root[data-theme="christmas"] .block-label {
+  color: #20364b; background: #fbfdff; border: 1px solid #b9cedd;
+  font-family: 'Courier New', monospace; border-radius: 5px;
+}
+.christmas-sprite.block-christmas-art { width: 42px; height: 42px; margin-left: auto; }
+:root[data-theme="christmas"] .block-progress .progress > span { background-color: var(--good) !important; }
+:root[data-theme="christmas"] .checkline .box { border-color: #8ca8b8; border-radius: 7px; }
+:root[data-theme="christmas"] .checkline.done .box { background: var(--good); border-color: var(--good); }
+:root[data-theme="christmas"] .checkline.done { background: #eaf3ef; }
+:root[data-theme="christmas"] .checkline:active { background: var(--accent-soft); }
+:root[data-theme="christmas"] .btn { border-radius: 7px; }
+:root[data-theme="christmas"] .btn.danger { border-color: #d7a6b0; }
+:root[data-theme="christmas"] .btn.danger:hover { background: var(--accent-soft); }
+:root[data-theme="christmas"] input,
+:root[data-theme="christmas"] select,
+:root[data-theme="christmas"] textarea { background: #fbfdff; border-color: #adc2d2; }
+:root[data-theme="christmas"] .modal-backdrop { background: rgba(17, 35, 56, .65); }
+:root[data-theme="christmas"] .allowance-report-heading { background: #192e4a; color: #f4f8ff; }
+:root[data-theme="christmas"] .allowance-category { background: #f8e8ec; }
+:root[data-theme="christmas"] .allowance-category.savings { background: #e5efea; }
+:root[data-theme="christmas"] .allowance-category.giving { background: #f5ecd6; }
+:root[data-theme="christmas"] .allowance-category.taxes { background: #e3ecf5; }
+:root[data-theme="christmas"] .celebration-spark { color: #a87522; }
+:root[data-theme="christmas"] .confetti-one,
+:root[data-theme="christmas"] .confetti-four { background: #a93247; }
+:root[data-theme="christmas"] .confetti-two,
+:root[data-theme="christmas"] .confetti-five { background: #28705a; }
+:root[data-theme="christmas"] .confetti-three,
+:root[data-theme="christmas"] .confetti-six { background: #a87522; }
+
+:root[data-theme="christmas"] a:focus,
+:root[data-theme="christmas"] button:focus,
+:root[data-theme="christmas"] input:focus,
+:root[data-theme="christmas"] select:focus,
+:root[data-theme="christmas"] textarea:focus { outline: 3px solid #a93247; outline-offset: 3px; }
+:root[data-theme="christmas"] .topbar a:focus { outline-color: #f1d59a; }
+@supports selector(:focus-visible) {
+  :root[data-theme="christmas"] a:focus:not(:focus-visible),
+  :root[data-theme="christmas"] button:focus:not(:focus-visible) { outline: none; }
+}
+
+@container (min-width: 600px) {
+  .christmas-sprite.block-christmas-art {
+    position: absolute; top: 12px; right: 12px; width: 48px; height: 48px; margin: 0;
+  }
+  .checklist-block.empty .christmas-sprite.block-christmas-art {
+    position: static; width: 42px; height: 42px; margin-left: auto;
+  }
+}
+@supports not (container-type: inline-size) {
+  .christmas-season-label { margin-right: 20px; }
+  @media (min-width: 650px) {
+    .single .christmas-sprite.block-christmas-art {
+      position: absolute; top: 12px; right: 12px; width: 48px; height: 48px; margin: 0;
+    }
+    .single .checklist-block.empty .christmas-sprite.block-christmas-art {
+      position: static; width: 42px; height: 42px; margin-left: auto;
+    }
+  }
+}
+@media (max-width: 699px) {
+  .christmas-season-label { display: none; }
+  .christmas-welcome { height: 220px; }
+}
+@media (max-width: 560px) {
+  .christmas-welcome { height: 190px; margin-bottom: 22px; }
+  .settings-snowflake { font-size: 30px; }
+}

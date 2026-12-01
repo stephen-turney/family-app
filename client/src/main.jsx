@@ -7,6 +7,7 @@ import { ThemeProvider } from './components/ThemeProvider.jsx';
 import './styles.css';
 import './halloween.css';
 import './thanksgiving.css';
+import './christmas.css';
 
 const queryClient = new QueryClient({
   defaultOptions: { queries: { refetchOnWindowFocus: false } },

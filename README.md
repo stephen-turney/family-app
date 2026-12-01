@@ -42,7 +42,7 @@ The code and the removed data are parked in [`_archive/`](_archive/README.md) if
 back. Chores exist in the database and the API but are hidden from the UI.
 
 **Settings → Theme** offers **Default** (the original light appearance), **Spooky**, and
-**Thanksgiving**. Selecting a theme applies it immediately and saves the choice in the shared family settings, so it
+**Thanksgiving**, plus **Christmas**. Selecting a theme applies it immediately and saves the choice in the shared family settings, so it
 survives reloads and is used by other devices when they next load the app. Existing installations
 keep Spooky until a different theme is selected. Switching themes preserves saved member colours
 and task pictures.
@@ -59,6 +59,11 @@ The Thanksgiving skin uses a pixel art autumn welcome scene and transparent harv
 with cream cards, warm brown text, pumpkin and cranberry accents, and seasonal member colours.
 Morning, afternoon, and evening panels use gold, olive, and terracotta tints. Artwork is bundled
 locally in `client/src/assets/thanksgiving/`; styles live in `client/src/thanksgiving.css`.
+
+The Christmas skin uses a snowy pixel-art countryside with Santa and his reindeer
+flying over the field, blue and white cards, and the original Christmas sprite
+decorations. A snowflake opens Settings. Artwork is bundled locally in
+`client/src/assets/christmas/`; styles live in `client/src/christmas.css`.
 
 ## Requirements
 

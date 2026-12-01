@@ -9,8 +9,11 @@ import { memberColor } from '../lib/theme.js';
 import { useTheme } from '../components/ThemeProvider.jsx';
 import ThanksgivingSprite from '../components/ThanksgivingSprite.jsx';
 import autumnBackground from '../assets/thanksgiving/autumn-background.png';
+import ChristmasSprite from '../components/ChristmasSprite.jsx';
+import winterBackground from '../assets/christmas/winter-background-v5.png';
 
 const HARVEST_DECORATIONS = ['turkey', 'pie', 'pumpkin', 'leaves', 'acorn', 'cornucopia'];
+const CHRISTMAS_DECORATIONS = ['gift', 'snowman', 'christmas-tree', 'cocoa-mug', 'gingerbread', 'stocking'];
 
 function parseLocalDate(iso) {
   const [y, m, d] = iso.split('-').map(Number);
@@ -26,7 +29,7 @@ function shiftDate(iso, days) {
 // Landing page reached by clicking the family name in the header: one big photo
 // per member, tapping through to that person's daily checklist.
 export default function HomePage() {
-  const { theme, isSpooky, isThanksgiving } = useTheme();
+  const { theme, isSpooky, isThanksgiving, isChristmas } = useTheme();
   // Read per render, not once at module load. This heading is now the only place
   // the date shows (the topbar's copy was removed), so a stale one would be the
   // page claiming to be a day it isn't — and the tile counts have to agree with it.
@@ -62,6 +65,11 @@ export default function HomePage() {
       {isThanksgiving && (
         <div className="harvest-welcome" aria-hidden="true">
           <img className="harvest-welcome-art" src={autumnBackground} alt="" />
+        </div>
+      )}
+      {isChristmas && (
+        <div className="christmas-welcome" aria-hidden="true">
+          <img className="christmas-welcome-art" src={winterBackground} alt="" />
         </div>
       )}
       <div className="home-head">
@@ -108,6 +116,7 @@ export default function HomePage() {
           return (
             <Link key={m.id} to={`/tasks/${m.id}?date=${date}`} className="home-tile">
               {isThanksgiving && <ThanksgivingSprite name={HARVEST_DECORATIONS[index % HARVEST_DECORATIONS.length]} className="home-harvest-art" />}
+              {isChristmas && <ChristmasSprite name={CHRISTMAS_DECORATIONS[index % CHRISTMAS_DECORATIONS.length]} className="home-christmas-art" />}
               <span
                 className="home-avatar"
                 style={{ background: `${color}59`, borderColor: color }}
