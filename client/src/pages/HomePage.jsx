@@ -10,7 +10,7 @@ import { useTheme } from '../components/ThemeProvider.jsx';
 import ThanksgivingSprite from '../components/ThanksgivingSprite.jsx';
 import autumnBackground from '../assets/thanksgiving/autumn-background.png';
 import ChristmasSprite from '../components/ChristmasSprite.jsx';
-import winterBackground from '../assets/christmas/winter-background-v5.png';
+import winterBackground from '../assets/christmas/winter-background-v6.png';
 
 const HARVEST_DECORATIONS = ['turkey', 'pie', 'pumpkin', 'leaves', 'acorn', 'cornucopia'];
 const CHRISTMAS_DECORATIONS = ['gift', 'snowman', 'christmas-tree', 'cocoa-mug', 'gingerbread', 'stocking'];

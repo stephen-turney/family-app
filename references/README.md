@@ -172,5 +172,14 @@ size while retaining the forward-driving pose. Reduce the warm yellow moon
 by about 20%, keeping it centered behind the whole flying group. Preserve the
 two distant grazing deer and the established scenery.
 
-- [Current landscape with distant Santa and smaller moon](../client/src/assets/christmas/winter-background-v5.png)
+- [Landscape with distant Santa and smaller moon](../client/src/assets/christmas/winter-background-v5.png)
 - [Distant flight revision prompt](../output/imagegen/christmas/winter-distant-flight-prompt.md)
+
+### Plain moon without craters
+
+The user requested removing the moon's crater marks. Keep the moon plain while
+preserving its warm yellow color, size, position behind the distant flying group,
+and the rest of the Christmas scene.
+
+- [Current landscape with smooth moon](../client/src/assets/christmas/winter-background-v6.png)
+- [Smooth moon revision prompt](../output/imagegen/christmas/winter-smooth-moon-prompt.md)

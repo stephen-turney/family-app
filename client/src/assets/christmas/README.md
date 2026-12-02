@@ -38,7 +38,7 @@ selected in Settings. Switching themes does not change saved family data.
 
 ## Snowy landscape
 
-`winter-background-v5.png` is the Christmas home banner: a snowy field, evergreens,
+`winter-background-v6.png` is the Christmas home banner: a snowy field, evergreens,
 a warm cottage, and Santa flying with his reindeer in the central background.
 It was generated with the built-in image generation tool using the Thanksgiving
 landscape as the primary style reference and these Christmas sprites as a
@@ -48,14 +48,18 @@ then requested that Santa face right toward the reindeer while driving, with a
 moon in the sky behind him. Following a larger-moon revision, the latest scene
 places the whole flight farther away, reducing Santa, the sleigh, and all three
 flying reindeer to about 45% of their previous size. The warm yellow moon is
-about 20% smaller and remains centered behind the whole flying group. Two small
-grazing deer use simple coarse pixel shapes in the distant background near the
+about 20% smaller and remains centered behind the whole flying group. The latest
+revision removes crater marks, leaving a plain moon with its size, position,
+and warm yellow color preserved. Two small grazing deer use simple coarse pixel
+shapes in the distant background near the
 tree line, leaving the foreground snowy field open. Earlier scenes
 `winter-background.png`, `winter-background-v2.png`, `winter-background-v3.png`,
-and `winter-background-v4.png` are retained. The compact central flight remains
-visible in phone crops.
+`winter-background-v4.png`, and `winter-background-v5.png` are retained. The compact
+central flight remains visible in phone crops.
 
-- [Current scene with distant Santa and smaller moon](../../../../output/imagegen/christmas/winter-background-v5.png)
+- [Current scene with smooth moon](../../../../output/imagegen/christmas/winter-background-v6.png)
+- [Smooth moon edit prompt](../../../../output/imagegen/christmas/winter-smooth-moon-prompt.md)
+- [Previous scene with distant Santa and smaller moon](../../../../output/imagegen/christmas/winter-background-v5.png)
 - [Distant flight edit prompt](../../../../output/imagegen/christmas/winter-distant-flight-prompt.md)
 - [Previous scene with larger moon and grazing deer](../../../../output/imagegen/christmas/winter-background-v4.png)
 - [Larger moon and field deer edit prompt](../../../../output/imagegen/christmas/winter-large-moon-deer-prompt.md)
