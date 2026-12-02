@@ -10,7 +10,7 @@ import { useTheme } from '../components/ThemeProvider.jsx';
 import ThanksgivingSprite from '../components/ThanksgivingSprite.jsx';
 import autumnBackground from '../assets/thanksgiving/autumn-background.png';
 import ChristmasPresentWrap from '../components/ChristmasPresentWrap.jsx';
-import winterBackground from '../assets/christmas/winter-background-v6.png';
+import winterBackground from '../assets/christmas/winter-background-balanced-preview.png';
 
 const HARVEST_DECORATIONS = ['turkey', 'pie', 'pumpkin', 'leaves', 'acorn', 'cornucopia'];
 

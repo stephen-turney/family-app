@@ -48,6 +48,12 @@
   background-size: 400% 300%; background-repeat: no-repeat;
   image-rendering: pixelated; pointer-events: none;
 }
+.daynav-arrow.stocking-arrow {
+  width: 40px; height: 40px;
+  object-fit: contain; image-rendering: pixelated; pointer-events: none;
+}
+/* The supplied stocking hangs toe-left; mirror only the forward control. */
+.daynav-arrow.stocking-arrow-right { transform: translate(-50%, -50%) scaleX(-1); }
 
 /* Each row reserves room for bows outside the boxes, including on phones. */
 :root[data-theme="christmas"] .home-grid {

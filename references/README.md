@@ -91,6 +91,14 @@ Prepared outputs:
 - [Application assets and sprite-sheet guide](../client/src/assets/christmas/README.md)
 - [Background-extraction prompts](../output/imagegen/christmas/prompts.md)
 
+### Stocking navigation
+
+Use the [prepared stocking](../client/src/assets/christmas/stocking.png) for the
+Christmas theme's previous/next day controls on Home and the task checklists.
+Keep both stockings hanging upright: the original artwork's toe points left for
+previous, and a horizontal mirror points right for next. Preserve the supplied
+pixel art and the existing labeled navigation buttons.
+
 ## Christmas knit patterns — December 1, 2026
 
 The user supplied two knit-pattern screenshots and requested that their patterns
@@ -181,5 +189,35 @@ The user requested removing the moon's crater marks. Keep the moon plain while
 preserving its warm yellow color, size, position behind the distant flying group,
 and the rest of the Christmas scene.
 
-- [Current landscape with smooth moon](../client/src/assets/christmas/winter-background-v6.png)
+- [Detailed landscape with smooth moon](../client/src/assets/christmas/winter-background-v6.png)
 - [Smooth moon revision prompt](../output/imagegen/christmas/winter-smooth-moon-prompt.md)
+
+### Whole-scene style exploration
+
+The user requested the same "humanization" previously applied to the snowman,
+Santa, and reindeer across the whole image, to see the result. Create a separate
+comparison variant with deliberate coarse pixel shapes, fewer colors and shading
+details, simpler snowbanks and tree branches, and clearer house/fence geometry.
+Keep the approved composition, plain yellow moon, distant flight, and two tiny
+grazing deer. The crater-free v6 scene was retained as the detailed reference
+during this exploration.
+
+- [Whole-scene comparison artwork](../client/src/assets/christmas/winter-background-handcrafted-preview.png)
+- [Style exploration prompt and source references](../output/imagegen/christmas/winter-handcrafted-preview-prompt.md)
+
+### Balanced whole-scene variant
+
+The user approved the simplified whole-scene image and requested keeping it,
+then asked for a second version that splits the difference between that image
+and the detailed crater-free v6 scene. Preserve the simplified artwork and save
+another comparison variant with clean pixel shapes plus moderate environmental
+shading, snowbank depth, branch structure, and warm cottage lighting.
+
+The user selected the balanced version for the Christmas theme and requested
+committing and pushing the finished changes. The current home banner uses
+`winter-background-balanced-preview.png`. Keep the approved simplified scene
+and detailed v6 scene as separate retained assets.
+
+- [Approved simplified scene](../client/src/assets/christmas/winter-background-handcrafted-preview.png)
+- [Current approved balanced scene](../client/src/assets/christmas/winter-background-balanced-preview.png)
+- [Balanced variant prompt and input roles](../output/imagegen/christmas/winter-balanced-preview-prompt.md)
