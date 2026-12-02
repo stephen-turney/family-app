@@ -9,11 +9,10 @@ import { memberColor } from '../lib/theme.js';
 import { useTheme } from '../components/ThemeProvider.jsx';
 import ThanksgivingSprite from '../components/ThanksgivingSprite.jsx';
 import autumnBackground from '../assets/thanksgiving/autumn-background.png';
-import ChristmasSprite from '../components/ChristmasSprite.jsx';
+import ChristmasPresentWrap from '../components/ChristmasPresentWrap.jsx';
 import winterBackground from '../assets/christmas/winter-background-v6.png';
 
 const HARVEST_DECORATIONS = ['turkey', 'pie', 'pumpkin', 'leaves', 'acorn', 'cornucopia'];
-const CHRISTMAS_DECORATIONS = ['gift', 'snowman', 'christmas-tree', 'cocoa-mug', 'gingerbread', 'stocking'];
 
 function parseLocalDate(iso) {
   const [y, m, d] = iso.split('-').map(Number);
@@ -113,19 +112,9 @@ export default function HomePage() {
           const stat = statFor(m.id);
           const hasTasks = stat && stat.expected > 0;
           const points = Math.min(stat?.points || 0, 200);
-          return (
-            <Link key={m.id} to={`/tasks/${m.id}?date=${date}`} className="home-tile">
-              {isThanksgiving && <ThanksgivingSprite name={HARVEST_DECORATIONS[index % HARVEST_DECORATIONS.length]} className="home-harvest-art" />}
-              {isChristmas && <ChristmasSprite name={CHRISTMAS_DECORATIONS[index % CHRISTMAS_DECORATIONS.length]} className="home-christmas-art" />}
-              <span
-                className="home-avatar"
-                style={{ background: `${color}59`, borderColor: color }}
-              >
-                <Avatar member={m} size={200} />
-              </span>
-
+          const details = (
+            <>
               <strong className="home-name">{m.name}</strong>
-
               {hasTasks ? (
                 <>
                   <div className="progress">
@@ -140,6 +129,20 @@ export default function HomePage() {
                   Nothing due {date === today ? 'today' : format(parseLocalDate(date), 'EEEE')}
                 </span>
               )}
+            </>
+          );
+          return (
+            <Link key={m.id} to={`/tasks/${m.id}?date=${date}`} className="home-tile">
+              {isThanksgiving && <ThanksgivingSprite name={HARVEST_DECORATIONS[index % HARVEST_DECORATIONS.length]} className="home-harvest-art" />}
+              {isChristmas && <ChristmasPresentWrap />}
+              <span
+                className="home-avatar"
+                style={{ background: isChristmas ? '#fffaed' : `${color}59`, borderColor: isChristmas ? '#fff9e9' : color }}
+              >
+                <Avatar member={m} size={200} />
+              </span>
+
+              {isChristmas ? <div className="home-present-tag">{details}</div> : details}
             </Link>
           );
         })}

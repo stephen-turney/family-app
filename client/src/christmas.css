@@ -49,17 +49,94 @@
   image-rendering: pixelated; pointer-events: none;
 }
 
+/* Each row reserves room for bows outside the boxes, including on phones. */
+:root[data-theme="christmas"] .home-grid {
+  padding-top: 66px; row-gap: 94px; column-gap: 32px;
+}
 :root[data-theme="christmas"] .home-tile {
-  position: relative; border: 2px solid var(--border); border-top: 3px solid #adc8d9;
+  --gift-paper: #a93247;
+  --gift-edge: #7e2335;
+  --gift-ribbon: #e8be67;
+  --gift-ribbon-light: #ffe5a3;
+  --gift-ribbon-shade: #c18c36;
+  --gift-ribbon-edge: #9c6c2c;
+  position: relative; overflow: visible; min-width: 0;
+  padding: 48px 24px 24px; gap: 20px;
+  border: 2px solid var(--gift-edge); border-radius: 7px 7px 12px 12px;
+  background: url('./assets/christmas/gift-wrap-pattern.svg') repeat, var(--gift-paper);
+  box-shadow: inset 0 -6px 0 rgba(0, 0, 0, .12), 0 5px 0 #c9d7e1, 0 10px 20px rgba(24, 50, 77, .12);
+}
+:root[data-theme="christmas"] .home-tile:nth-child(4n + 2) {
+  --gift-paper: #28705a; --gift-edge: #194d3d;
+}
+:root[data-theme="christmas"] .home-tile:nth-child(4n + 3) {
+  --gift-paper: #334873; --gift-edge: #213352;
+}
+:root[data-theme="christmas"] .home-tile:nth-child(4n + 4) {
+  --gift-paper: #e9d8b2; --gift-edge: #b09a72;
+  --gift-ribbon: #b2384b; --gift-ribbon-light: #da6471;
+  --gift-ribbon-shade: #8a2338; --gift-ribbon-edge: #711c2d;
+  background-color: var(--gift-paper);
+  background-image: repeating-linear-gradient(45deg, transparent, transparent 14px, rgba(255, 253, 240, .35) 14px, rgba(255, 253, 240, .35) 17px);
 }
 :root[data-theme="christmas"] .home-tile:hover {
-  border-color: #6f9bb6;
-  box-shadow: 0 4px 0 #c4d8e6, 0 12px 24px rgba(24, 50, 77, .12);
+  box-shadow: inset 0 -6px 0 rgba(0, 0, 0, .12), 0 5px 0 #c9d7e1, 0 16px 28px rgba(24, 50, 77, .19);
 }
-.christmas-sprite.home-christmas-art {
-  position: absolute; top: 10px; right: 10px; width: 58px; height: 58px;
+.present-wrap { position: absolute; top: 0; right: 0; bottom: 0; left: 0; pointer-events: none; }
+.present-ribbon-vertical,
+.present-ribbon-horizontal,
+.present-lid { position: absolute; }
+.present-ribbon-vertical {
+  top: 0; bottom: 0; left: 50%; width: 42px; margin-left: -21px;
+  background: linear-gradient(90deg, var(--gift-ribbon-shade), var(--gift-ribbon) 14%, var(--gift-ribbon-light) 48%, var(--gift-ribbon) 86%, var(--gift-ribbon-shade));
+  border-right: 1px solid var(--gift-ribbon-edge); border-left: 1px solid var(--gift-ribbon-edge);
 }
-:root[data-theme="christmas"] .home-avatar,
+.present-ribbon-horizontal {
+  top: 155px; left: 0; right: 0; height: 36px;
+  border-top: 1px solid var(--gift-ribbon-edge); border-bottom: 1px solid var(--gift-ribbon-edge);
+  background: linear-gradient(var(--gift-ribbon-shade), var(--gift-ribbon) 18%, var(--gift-ribbon-light) 50%, var(--gift-ribbon) 82%, var(--gift-ribbon-shade));
+}
+.present-lid {
+  top: -3px; left: -7px; right: -7px; height: 26px;
+  border: 2px solid var(--gift-edge); border-radius: 5px;
+  background: url('./assets/christmas/gift-wrap-pattern.svg') repeat, var(--gift-paper);
+  box-shadow: inset 0 4px 0 rgba(255, 255, 255, .16), 0 5px 0 rgba(0, 0, 0, .14);
+}
+.present-lid::after {
+  content: ''; position: absolute; top: 0; bottom: 0; left: 50%; width: 42px; margin-left: -21px;
+  border-left: 1px solid var(--gift-ribbon-edge); border-right: 1px solid var(--gift-ribbon-edge);
+  background: linear-gradient(90deg, var(--gift-ribbon), var(--gift-ribbon-light), var(--gift-ribbon));
+}
+.present-bow {
+  position: absolute; top: -70px; left: 50%; width: 184px; height: 111px;
+  margin-left: -92px; overflow: visible; filter: drop-shadow(0 3px 1px rgba(0, 0, 0, .12));
+}
+.present-bow-loop, .present-bow-knot { fill: var(--gift-ribbon); }
+.present-bow-tail { fill: var(--gift-ribbon); }
+.present-bow-fold { fill: var(--gift-ribbon-shade); }
+.present-bow-crease { fill: none; stroke: var(--gift-ribbon-light); stroke-linecap: round; }
+:root[data-theme="christmas"] .home-avatar {
+  position: relative; flex-shrink: 0;
+  box-shadow: 0 0 0 5px rgba(255, 249, 233, .32), 0 5px 10px rgba(0, 0, 0, .16);
+}
+.home-present-tag {
+  position: relative; display: flex; flex-direction: column; align-items: center; gap: 10px;
+  width: 100%; min-width: 0; padding: 16px 18px 14px;
+  background: #fffaed; border: 1px solid #e6d9bd; border-radius: 5px;
+  box-shadow: 0 3px 0 rgba(0, 0, 0, .13); text-align: center; overflow-wrap: anywhere;
+}
+.home-present-tag::before {
+  content: ''; position: absolute; top: 5px; left: 50%; width: 4px; height: 4px;
+  margin-left: -2px; background: #b8a582; border-radius: 50%;
+}
+:root[data-theme="christmas"] .home-present-tag .muted { color: #5d655f; }
+:root[data-theme="christmas"] .home-present-tag .progress { background: #e7e2d5; }
+@supports not (container-type: inline-size) {
+  :root[data-theme="christmas"] .home-grid { grid-row-gap: 94px; grid-column-gap: 32px; }
+  :root[data-theme="christmas"] .home-tile > .home-avatar { margin-top: 0; }
+  :root[data-theme="christmas"] .home-tile > .home-present-tag { margin-top: 20px; }
+  .home-present-tag > * + * { margin-top: 10px; }
+}
 :root[data-theme="christmas"] .checklist-avatar { box-shadow: 0 0 0 5px #e4edf4; }
 :root[data-theme="christmas"] .home-name { color: #20364b; }
 :root[data-theme="christmas"] .card { border-top: 3px solid #adc8d9; }
