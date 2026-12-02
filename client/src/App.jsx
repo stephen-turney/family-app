@@ -52,7 +52,6 @@ export default function App() {
           </span>
         </span>}
         {isThanksgiving && <span className="harvest-season-label">Give Thanks</span>}
-        {isChristmas && <span className="christmas-season-label">Merry Christmas</span>}
         {/* Icon only, hard right, in the space the date used to hold. */}
         <NavLink
           to="/settings"

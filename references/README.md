@@ -221,3 +221,11 @@ and detailed v6 scene as separate retained assets.
 - [Approved simplified scene](../client/src/assets/christmas/winter-background-handcrafted-preview.png)
 - [Current approved balanced scene](../client/src/assets/christmas/winter-background-balanced-preview.png)
 - [Balanced variant prompt and input roles](../output/imagegen/christmas/winter-balanced-preview-prompt.md)
+
+## Christmas knit top bar — December 1, 2026
+
+Replace the Christmas theme's blue top bar with the
+[red-and-ivory Fair Isle pattern](christmas/patterns/red-ivory-knit-reference.png).
+Use cream panels with cranberry serif lettering for the family name and the
+snowflake Settings control so the text stays readable against the knit motifs.
+The user requested removing the “Merry Christmas” greeting for now.

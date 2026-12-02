@@ -18,20 +18,29 @@
 
 :root[data-theme="christmas"] body { background: var(--bg); }
 :root[data-theme="christmas"] .topbar {
-  color: #f4f8ff; background: #192e4a;
-  border-bottom: 3px solid #a9c5d8;
-  box-shadow: 0 2px 0 #d8e5ef;
+  color: #fff8dd;
+  background: #b92135 url('./assets/christmas/knit-red.svg') repeat center;
+  background-size: 144px 91.2px;
+  border-bottom: 3px solid #7e2335;
+  box-shadow: 0 2px 0 #e6d9bd;
 }
-:root[data-theme="christmas"] .brand { font-weight: 800; }
-:root[data-theme="christmas"] a.brand:hover { color: #f1d59a; opacity: 1; }
-.settings-snowflake { color: #f4f8ff; font-size: 34px; line-height: 1; }
-.christmas-season-label {
-  color: #f1d59a; font: 700 12px 'Courier New', monospace;
-  letter-spacing: .13em; text-transform: uppercase; white-space: nowrap;
+:root[data-theme="christmas"] .brand {
+  min-height: 44px; padding: 8px 14px;
+  color: #7e2335; background: #fff8dd;
+  border: 1px solid #e6d9bd; border-radius: 6px;
+  box-shadow: 0 2px 0 rgba(88, 17, 32, .22);
+  font: 700 22px/1.15 Georgia, 'Times New Roman', serif;
+  letter-spacing: .02em;
 }
-:root[data-theme="christmas"] .nav-gear { opacity: 1; }
+:root[data-theme="christmas"] a.brand:hover { color: #a3263e; background: #fffdf4; opacity: 1; }
+.settings-snowflake { color: #7e2335; font-size: 34px; line-height: 1; }
+:root[data-theme="christmas"] .nav-gear {
+  opacity: 1; background: #fff8dd;
+  border: 1px solid #e6d9bd; border-radius: 6px;
+  box-shadow: 0 2px 0 rgba(88, 17, 32, .22);
+}
 :root[data-theme="christmas"] .nav-gear:hover,
-:root[data-theme="christmas"] .nav-gear.active { background: #334d6a; }
+:root[data-theme="christmas"] .nav-gear.active { background: #fffdf4; border-color: #7e2335; }
 
 /* Artwork only. Its central sleigh remains in view in the narrower phone crop. */
 .christmas-welcome {
@@ -201,7 +210,7 @@
 :root[data-theme="christmas"] input:focus,
 :root[data-theme="christmas"] select:focus,
 :root[data-theme="christmas"] textarea:focus { outline: 3px solid #a93247; outline-offset: 3px; }
-:root[data-theme="christmas"] .topbar a:focus { outline-color: #f1d59a; }
+:root[data-theme="christmas"] .topbar a:focus { outline-color: #fff8dd; }
 @supports selector(:focus-visible) {
   :root[data-theme="christmas"] a:focus:not(:focus-visible),
   :root[data-theme="christmas"] button:focus:not(:focus-visible) { outline: none; }
@@ -216,7 +225,6 @@
   }
 }
 @supports not (container-type: inline-size) {
-  .christmas-season-label { margin-right: 20px; }
   @media (min-width: 650px) {
     .single .christmas-sprite.block-christmas-art {
       position: absolute; top: 12px; right: 12px; width: 48px; height: 48px; margin: 0;
@@ -227,7 +235,7 @@
   }
 }
 @media (max-width: 699px) {
-  .christmas-season-label { display: none; }
+  :root[data-theme="christmas"] .brand { font-size: 20px; }
   .christmas-welcome { height: 220px; }
 }
 @media (max-width: 560px) {
