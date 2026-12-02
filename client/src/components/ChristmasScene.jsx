@@ -2,6 +2,7 @@ import { useEffect, useId, useRef, useState } from 'react';
 import clearedScenery from '../assets/christmas/winter-background-animation.png';
 import originalArtwork from '../assets/christmas/winter-background-balanced-preview.png';
 import ChristmasFlight from './ChristmasFlight.jsx';
+import ChristmasFieldDeer from './ChristmasFieldDeer.jsx';
 import { CHRISTMAS_FLIGHT_SKY_PATH } from '../lib/christmasFlightSky.js';
 import '../christmas-scene.css';
 
@@ -103,6 +104,7 @@ export default function ChristmasScene() {
         mask={`url(#${smokeMaskId}-moon)`} filter={`url(#${smokeMaskId}-moon-tone)`} />
       <ChimneySmoke />
       <g clipPath={`url(#${smokeMaskId}-open-sky)`}><ChristmasFlight /></g>
+      <ChristmasFieldDeer />
       <SnowmanBlink />
       <g className="christmas-snowfall" fill="#f6fbff">
         {SNOWFLAKES.map((flake, index) => (

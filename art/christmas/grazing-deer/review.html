@@ -1,0 +1,104 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Grazing deer study</title>
+  <style>
+    * { box-sizing: border-box; }
+    body { margin: 0; padding: clamp(18px, 4vw, 50px); font: 16px/1.5 system-ui, sans-serif; color: #283f43; background: #e8eeed; }
+    main { max-width: 900px; margin: auto; }
+    h1 { margin: 0; font: 600 clamp(28px, 6vw, 42px)/1.2 Georgia, serif; }
+    .toolbar, .controls, nav { display: flex; flex-wrap: wrap; align-items: center; gap: .6rem 1rem; }
+    .toolbar { margin: 1.25rem 0 .75rem; justify-content: space-between; }
+    select, button { color: inherit; background: #fbfcfb; font: inherit; border: 1px solid #acbdb9; border-radius: .4rem; padding: .35rem .65rem; }
+    .stage { display: grid; place-items: center; overflow-x: auto; height: min(380px, 66vh); min-height: 200px; background: #ccdcf5; border: 1px solid #bacbdc; border-radius: .5rem; }
+    .sprite { flex: none; image-rendering: pixelated; background: url(grazing-deer-sheet.png) left top / auto no-repeat; }
+    .controls { margin-top: .75rem; }
+    .frame { font-variant-numeric: tabular-nums; }
+    nav { margin-top: 1.75rem; }
+    a { color: #17564d; text-underline-offset: 3px; }
+    [hidden] { display: none; }
+  </style>
+</head>
+<body>
+  <main>
+    <h1>Grazing deer study</h1>
+    <div class="toolbar">
+      <label>Scale <select id="scale"><option value="1">Actual size (1×)</option><option value="4">Enlarged (4×)</option></select></label>
+      <span id="frame" class="frame"></span>
+    </div>
+    <div class="stage">
+      <div class="sprite" role="img" aria-label="A field deer grazes, lifts its head, looks around, and walks to a new patch of snow."></div>
+      <noscript><img src="grazing-deer-loop.png" alt="Looping grazing deer at native size"></noscript>
+    </div>
+    <div class="controls">
+      <button id="play" type="button">Pause</button>
+      <button id="replay" type="button">Replay</button>
+      <button id="previous" type="button" hidden>Previous frame</button>
+      <button id="next" type="button" hidden>Next frame</button>
+    </div>
+    <nav aria-label="Study files"><a href="grazing-deer.pxo" download>Pixelorama project</a><a href="grazing-deer-loop.png">Native loop</a><a href="grazing-deer-sheet.png">Sprite sheet</a></nav>
+  </main>
+  <script src="timing.js"></script>
+  <script>
+    const { width, height, durations, phases } = deerTiming;
+    const sprite = document.querySelector('.sprite');
+    const scale = document.querySelector('#scale');
+    const play = document.querySelector('#play');
+    const previous = document.querySelector('#previous');
+    const next = document.querySelector('#next');
+    const frameCount = durations.length;
+    let index = 0;
+    let playing = !matchMedia('(prefers-reduced-motion: reduce)').matches;
+    let remaining = durations[0];
+    let due = 0;
+    let timer;
+
+    function draw() {
+      const zoom = Number(scale.value);
+      sprite.style.width = width * zoom + 'px';
+      sprite.style.height = height * zoom + 'px';
+      sprite.style.backgroundSize = `${width * frameCount * zoom}px ${height * zoom}px`;
+      sprite.style.backgroundPositionX = -index * width * zoom + 'px';
+      const phase = phases.find(tag => index + 1 >= tag.from && index + 1 <= tag.to);
+      const label = phase ? phase.name + ' · ' : '';
+      document.querySelector('#frame').textContent = `${label}Frame ${index + 1} of ${frameCount}`;
+      play.textContent = playing ? 'Pause' : 'Play';
+      previous.hidden = next.hidden = playing;
+    }
+    function schedule() {
+      clearTimeout(timer);
+      if (!playing || document.hidden) return;
+      due = performance.now() + remaining;
+      timer = setTimeout(() => move(1), remaining);
+    }
+    function move(offset) {
+      index = (index + offset + frameCount) % frameCount;
+      remaining = durations[index];
+      draw();
+      schedule();
+    }
+    function freeze() {
+      clearTimeout(timer);
+      remaining = Math.max(0, due - performance.now());
+    }
+    play.addEventListener('click', () => {
+      if (playing) freeze();
+      playing = !playing;
+      draw();
+      schedule();
+    });
+    document.querySelector('#replay').addEventListener('click', () => { playing = true; move(-index); });
+    next.addEventListener('click', () => move(1));
+    previous.addEventListener('click', () => move(-1));
+    scale.addEventListener('change', draw);
+    document.addEventListener('visibilitychange', () => {
+      if (!playing) return;
+      if (document.hidden) freeze(); else schedule();
+    });
+    draw();
+    schedule();
+  </script>
+</body>
+</html>

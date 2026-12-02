@@ -280,3 +280,10 @@ contains the resting, raised, forward, and settling hand poses.
 User-provided [present box shading screenshot](christmas/present-box-shading-reference.png).
 Remove the dark inset shading, pale bottom edge, and outer shadow from the
 Christmas user-selection present boxes, including on hover.
+
+## Grazing deer animation study — December 1, 2026
+
+Use the small antlerless deer on the left of the [approved snowy field](../client/src/assets/christmas/winter-background-balanced-preview.png) as the reference. The requested sequence is chewing, raising its head to look around, taking a few steps, then lowering its head to graze again. Review the [standalone Pixelorama loop](../art/christmas/grazing-deer/review.html) at its native pixel size before integrating it into the banner.
+
+On December 2, the user approved the loop for both field deer. In the banner
+they face inward at their original spots and take turns looking up and walking.

@@ -1,0 +1,109 @@
+/* Generated from the Pixelorama timeline by art/christmas/grazing-deer/build-banner.py.
+   Each keyframe holds a whole cell until the next authored pose. */
+.christmas-field-graze {
+  animation: christmas-field-graze 54.8s steps(1, end) infinite;
+}
+.christmas-field-graze-companion { animation-delay: -27.4s; }
+
+@keyframes christmas-field-graze {
+  0%, 50%, 56.93430657%, 64.41605839%, 70.98540146%, 78.10218978%, 85.03649635%, 92.51824818%, 99.08759124%, 100% { transform: translate(0px, 0px); }
+  2.18978102%, 52.18978102%, 59.67153285%, 66.24087591%, 73.35766423%, 80.2919708%, 87.77372263%, 94.34306569% { transform: translate(-96px, 0px); }
+  2.55474453%, 52.55474453%, 60.03649635%, 66.60583942%, 73.72262774%, 80.65693431%, 88.13868613%, 94.7080292% { transform: translate(-192px, 0px); }
+  3.10218978%, 53.10218978%, 60.58394161%, 67.15328467%, 74.27007299%, 81.20437956%, 88.68613139%, 95.25547445% { transform: translate(-288px, 0px); }
+  4.74452555%, 54.74452555%, 62.22627737%, 68.79562044%, 75.91240876%, 82.84671533%, 90.32846715%, 96.89781022% { transform: translate(-384px, 0px); }
+  5.10948905%, 55.10948905%, 62.59124088%, 69.16058394%, 76.27737226%, 83.21167883%, 90.69343066%, 97.26277372% { transform: translate(-480px, 0px); }
+  5.65693431%, 55.65693431%, 63.13868613%, 69.7080292%, 76.82481752%, 83.75912409%, 91.24087591%, 97.81021898% { transform: translate(-576px, 0px); }
+  6.93430657% { transform: translate(-672px, 0px); }
+  7.29927007% { transform: translate(-768px, 0px); }
+  7.66423358% { transform: translate(-864px, 0px); }
+  8.02919708% { transform: translate(0px, -64px); }
+  8.39416058% { transform: translate(-96px, -64px); }
+  9.12408759% { transform: translate(-192px, -64px); }
+  9.48905109% { transform: translate(-288px, -64px); }
+  9.8540146% { transform: translate(-384px, -64px); }
+  11.13138686% { transform: translate(-480px, -64px); }
+  11.67883212% { transform: translate(-576px, -64px); }
+  12.04379562% { transform: translate(-672px, -64px); }
+  12.40875912% { transform: translate(-768px, -64px); }
+  13.13868613% { transform: translate(-864px, -64px); }
+  13.50364964% { transform: translate(0px, -128px); }
+  13.86861314% { transform: translate(-96px, -128px); }
+  14.23357664% { transform: translate(-192px, -128px); }
+  14.59854015% { transform: translate(-288px, -128px); }
+  14.96350365% { transform: translate(-384px, -128px); }
+  15.32846715% { transform: translate(-480px, -128px); }
+  15.69343066% { transform: translate(-576px, -128px); }
+  16.05839416% { transform: translate(-672px, -128px); }
+  16.42335766% { transform: translate(-768px, -128px); }
+  16.78832117% { transform: translate(-864px, -128px); }
+  17.15328467% { transform: translate(0px, -192px); }
+  17.51824818% { transform: translate(-96px, -192px); }
+  17.88321168% { transform: translate(-192px, -192px); }
+  18.24817518% { transform: translate(-288px, -192px); }
+  18.61313869% { transform: translate(-384px, -192px); }
+  18.97810219% { transform: translate(-480px, -192px); }
+  19.7080292% { transform: translate(-576px, -192px); }
+  20.0729927% { transform: translate(-672px, -192px); }
+  20.4379562% { transform: translate(-768px, -192px); }
+  20.80291971% { transform: translate(-864px, -192px); }
+  21.16788321% { transform: translate(0px, -256px); }
+  21.53284672% { transform: translate(-96px, -256px); }
+  23.72262774% { transform: translate(-192px, -256px); }
+  24.08759124% { transform: translate(-288px, -256px); }
+  24.6350365% { transform: translate(-384px, -256px); }
+  26.27737226% { transform: translate(-480px, -256px); }
+  26.64233577% { transform: translate(-576px, -256px); }
+  27.18978102% { transform: translate(-672px, -256px); }
+  28.83211679% { transform: translate(-768px, -256px); }
+  29.19708029% { transform: translate(-864px, -256px); }
+  29.74452555% { transform: translate(0px, -320px); }
+  31.02189781% { transform: translate(-96px, -320px); }
+  31.38686131% { transform: translate(-192px, -320px); }
+  31.75182482% { transform: translate(-288px, -320px); }
+  32.11678832% { transform: translate(-384px, -320px); }
+  32.48175182% { transform: translate(-480px, -320px); }
+  33.21167883% { transform: translate(-576px, -320px); }
+  33.57664234% { transform: translate(-672px, -320px); }
+  33.94160584% { transform: translate(-768px, -320px); }
+  34.30656934% { transform: translate(-864px, -320px); }
+  34.67153285% { transform: translate(0px, -384px); }
+  35.03649635% { transform: translate(-96px, -384px); }
+  35.40145985% { transform: translate(-192px, -384px); }
+  35.76642336% { transform: translate(-288px, -384px); }
+  36.13138686% { transform: translate(-384px, -384px); }
+  36.49635036% { transform: translate(-480px, -384px); }
+  36.86131387% { transform: translate(-576px, -384px); }
+  37.40875912% { transform: translate(-672px, -384px); }
+  37.77372263% { transform: translate(-768px, -384px); }
+  38.13868613% { transform: translate(-864px, -384px); }
+  38.50364964% { transform: translate(0px, -448px); }
+  38.86861314% { transform: translate(-96px, -448px); }
+  39.23357664% { transform: translate(-192px, -448px); }
+  39.59854015% { transform: translate(-288px, -448px); }
+  39.96350365% { transform: translate(-384px, -448px); }
+  40.32846715% { transform: translate(-480px, -448px); }
+  40.69343066% { transform: translate(-576px, -448px); }
+  41.05839416% { transform: translate(-672px, -448px); }
+  41.42335766% { transform: translate(-768px, -448px); }
+  41.78832117% { transform: translate(-864px, -448px); }
+  42.15328467% { transform: translate(0px, -512px); }
+  42.51824818% { transform: translate(-96px, -512px); }
+  42.88321168% { transform: translate(-192px, -512px); }
+  43.24817518% { transform: translate(-288px, -512px); }
+  43.97810219% { transform: translate(-384px, -512px); }
+  44.34306569% { transform: translate(-480px, -512px); }
+  44.7080292% { transform: translate(-576px, -512px); }
+  45.0729927% { transform: translate(-672px, -512px); }
+  45.4379562% { transform: translate(-768px, -512px); }
+  45.80291971% { transform: translate(-864px, -512px); }
+  46.16788321% { transform: translate(0px, -576px); }
+  46.53284672% { transform: translate(-96px, -576px); }
+  46.89781022% { transform: translate(-192px, -576px); }
+  47.26277372% { transform: translate(-288px, -576px); }
+  47.62773723% { transform: translate(-384px, -576px); }
+  48.17518248% { transform: translate(-480px, -576px); }
+  48.54014599% { transform: translate(-576px, -576px); }
+  48.90510949% { transform: translate(-672px, -576px); }
+  49.27007299% { transform: translate(-768px, -576px); }
+  49.6350365% { transform: translate(-864px, -576px); }
+}

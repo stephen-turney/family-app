@@ -71,7 +71,9 @@ central flight remains visible in phone crops.
 `ChristmasScene.jsx` uses the approved `winter-background-balanced-preview.png`
 as its base. Two soft masks bring in clean sky from `winter-background-animation.png`
 above the chimney and where the flying team was painted across the moon.
-The snowman blinks and the field deer are part of the original illustration.
+Two small clearing patches cover the painted field deer. Their animated
+replacements share the [grazing deer Pixelorama project](../../../../art/christmas/grazing-deer/).
+They face each other and take turns walking while the other deer chews.
 
 `ChristmasFlight.jsx` uses the [reindeer Pixelorama project and export](../../../../art/christmas/reindeer-flight/)
 and the [Santa driving cels](../../../../art/christmas/santa-driving/).
