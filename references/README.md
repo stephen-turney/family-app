@@ -230,6 +230,31 @@ Use cream panels with cranberry serif lettering for the family name and the
 snowflake Settings control so the text stays readable against the knit motifs.
 The user requested removing the “Merry Christmas” greeting for now.
 
+## Christmas banner animation — December 1, 2026
+
+Animate the approved balanced landscape on the homepage: gentle snowfall that
+gradually accumulates; occasional snowman blinks and a cozy settling shimmy;
+Santa flying slowly left to right with moving reindeer legs and occasional
+rein flicks, waiting 30 seconds offscreen before replaying; two distant deer
+raising their heads, looking around, stepping to a new patch, lowering their
+heads and chewing. Follow-up: add chimney smoke puffing upward into the sky.
+
+After reviewing the live animation, the user chose to keep falling snow,
+chimney smoke, and snowman blinking only. Restore Santa and the deer to their
+original static images and remove the snowman's shimmy. The approved balanced
+illustration now supplies all stationary characters directly; only the original
+smoke is covered by clear sky for the animated puffs.
+
+Keep the pixel art, scenery, small distant animals, banner dimensions, and
+centered phone crop. Snow accumulation grows to a shallow bank over three
+minutes and then stops growing. Animations pause when the banner is outside
+the viewport or the tab is hidden and show a still scene for reduced motion.
+
+- [Original approved balanced scene](../client/src/assets/christmas/winter-background-balanced-preview.png)
+- [Scenery prepared for animated layers](../client/src/assets/christmas/winter-background-animation.png)
+- [Background preparation prompts and method](../output/imagegen/christmas/winter-animation-background-prompts.md)
+- [Scene implementation](../client/src/components/ChristmasScene.jsx)
+
 ## Christmas page background — December 1, 2026
 
 User-provided [green color swatch](christmas/background-green-reference.png).

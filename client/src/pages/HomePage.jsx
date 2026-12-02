@@ -10,7 +10,7 @@ import { useTheme } from '../components/ThemeProvider.jsx';
 import ThanksgivingSprite from '../components/ThanksgivingSprite.jsx';
 import autumnBackground from '../assets/thanksgiving/autumn-background.png';
 import ChristmasPresentWrap from '../components/ChristmasPresentWrap.jsx';
-import winterBackground from '../assets/christmas/winter-background-balanced-preview.png';
+import ChristmasScene from '../components/ChristmasScene.jsx';
 
 const HARVEST_DECORATIONS = ['turkey', 'pie', 'pumpkin', 'leaves', 'acorn', 'cornucopia'];
 
@@ -68,7 +68,7 @@ export default function HomePage() {
       )}
       {isChristmas && (
         <div className="christmas-welcome" aria-hidden="true">
-          <img className="christmas-welcome-art" src={winterBackground} alt="" />
+          <ChristmasScene />
         </div>
       )}
       <div className="home-head">

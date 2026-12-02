@@ -45,7 +45,7 @@
 :root[data-theme="christmas"] .nav-gear:hover,
 :root[data-theme="christmas"] .nav-gear.active { background: #fffdf4; border-color: #7e2335; }
 
-/* Artwork only. Its central sleigh remains in view in the narrower phone crop. */
+/* Artwork only. The SVG keeps moving layers aligned in the phone crop. */
 .christmas-welcome {
   max-width: 860px; height: 286px; margin: 0 auto 24px;
   overflow: hidden; border: 2px solid #a9c5d8; border-radius: 10px;

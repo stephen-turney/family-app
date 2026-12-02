@@ -65,6 +65,19 @@ central flight remains visible in phone crops.
 
 - [Current approved balanced scene](../../../../output/imagegen/christmas/winter-background-balanced-preview.png)
 - [Balanced variant prompt and reference roles](../../../../output/imagegen/christmas/winter-balanced-preview-prompt.md)
+
+## Animated homepage scene
+
+`winter-background-animation.png` is a separate scenery plate prepared from the
+approved balanced illustration, with the snowman, flying team, grazing deer,
+and chimney smoke removed for the initial animation exploration. After live
+review, the user chose static Santa, deer, and snowman poses, with only blinking,
+snowfall, and chimney smoke animated. `ChristmasScene.jsx` therefore uses the
+original `winter-background-balanced-preview.png` as the full scene, covering
+only its stationary smoke with a softly masked patch of clear sky from the prepared
+plate. Snowfall and a bounded growing snowbank remain animated overlays.
+
+- [Background preparation prompts and method](../../../../output/imagegen/christmas/winter-animation-background-prompts.md)
 - [Detailed scene with smooth moon](../../../../output/imagegen/christmas/winter-background-v6.png)
 - [Smooth moon edit prompt](../../../../output/imagegen/christmas/winter-smooth-moon-prompt.md)
 - [Previous scene with distant Santa and smaller moon](../../../../output/imagegen/christmas/winter-background-v5.png)
