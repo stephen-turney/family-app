@@ -1,6 +1,8 @@
 import { useEffect, useId, useRef, useState } from 'react';
 import clearedScenery from '../assets/christmas/winter-background-animation.png';
 import originalArtwork from '../assets/christmas/winter-background-balanced-preview.png';
+import ChristmasFlight from './ChristmasFlight.jsx';
+import { CHRISTMAS_FLIGHT_SKY_PATH } from '../lib/christmasFlightSky.js';
 import '../christmas-scene.css';
 
 const SNOWFLAKES = Array.from({ length: 78 }, (_, index) => ({
@@ -62,10 +64,19 @@ export default function ChristmasScene() {
       aria-hidden="true"
       focusable="false"
     >
-      {/* Keep every character in the approved static artwork. Replace only
-          the original smoke with clear sky before adding the rising puffs. */}
+      {/* Start with the approved illustration and clear the two moving sky elements. */}
       <image href={originalArtwork} xlinkHref={originalArtwork} width="2172" height="724" />
       <defs>
+        <clipPath id={`${smokeMaskId}-open-sky`}><path d={CHRISTMAS_FLIGHT_SKY_PATH} clipRule="evenodd" /></clipPath>
+        {/* The prepared plate is slightly cooler than the illustrated sky.
+            Match its local RGB levels before blending across the moon. */}
+        <filter id={`${smokeMaskId}-moon-tone`} filterUnits="userSpaceOnUse" x="820" y="155" width="430" height="162" colorInterpolationFilters="sRGB">
+          <feColorMatrix type="matrix" values="1 0 0 0 -.004  0 1 0 0 -.025  0 0 1 0 -.071  0 0 0 1 0" />
+        </filter>
+        <filter id={`${smokeMaskId}-soften`}><feGaussianBlur stdDeviation="6" /></filter>
+        <mask id={`${smokeMaskId}-moon`} maskUnits="userSpaceOnUse" x="820" y="155" width="430" height="162">
+          <rect x="855" y="180" width="359" height="108" fill="white" filter={`url(#${smokeMaskId}-soften)`} />
+        </mask>
         {/* Keep the old plume fully covered while softly blending the nearby
             sky; a hard rectangle exposes small color differences in the plate. */}
         <linearGradient id={`${smokeMaskId}-horizontal`} gradientUnits="userSpaceOnUse" x1="1776" y1="0" x2="1970" y2="0">
@@ -88,7 +99,10 @@ export default function ChristmasScene() {
         </mask>
       </defs>
       <image href={clearedScenery} xlinkHref={clearedScenery} width="2172" height="724" mask={`url(#${smokeMaskId})`} />
+      <image href={clearedScenery} xlinkHref={clearedScenery} width="2172" height="724"
+        mask={`url(#${smokeMaskId}-moon)`} filter={`url(#${smokeMaskId}-moon-tone)`} />
       <ChimneySmoke />
+      <g clipPath={`url(#${smokeMaskId}-open-sky)`}><ChristmasFlight /></g>
       <SnowmanBlink />
       <g className="christmas-snowfall" fill="#f6fbff">
         {SNOWFLAKES.map((flake, index) => (

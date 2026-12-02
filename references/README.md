@@ -262,6 +262,19 @@ Use its exact color, `#213b33`, for the Christmas theme's page background only.
 Keep the existing light panel surfaces and use light headings directly on the
 green background.
 
+## Flying reindeer stride study — December 1, 2026
+
+The user supplied this brief for the next Pixelorama animation:
+
+> Leave the scene, snowfall, and chimney smoke alone. Make a standalone looping preview of one reindeer flying in place, using the existing sprite’s palette and pixel scale. Block out the stride in 4–6 distinct poses on a fixed canvas and show me a contact sheet and a loop at actual size before integrating it. Once the stride reads, stagger it across the team, animate Santa’s hand separately, and keep the reins pinned to the hand and harness. Keep the source frames editable and add a repeatable sprite-sheet export.
+
+The visual reference is the [flying team in the approved banner](../client/src/assets/christmas/winter-background-balanced-preview.png). The user requested a bright red nose for the reindeer at the front. The [standalone study](../art/christmas/reindeer-flight/) shows this lead reindeer for stride review before work begins on the team.
+
+After approving the six poses, the user asked to see the team in the banner
+with staggered strides, the red nose on the leader, and reins attached to
+Santa’s moving hand and each harness. The [driver’s editable timeline](../art/christmas/santa-driving/)
+contains the resting, raised, forward, and settling hand poses.
+
 ## Christmas present card shadows — December 1, 2026
 
 User-provided [present box shading screenshot](christmas/present-box-shading-reference.png).

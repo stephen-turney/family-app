@@ -1,0 +1,29 @@
+.christmas-flight {
+  transform: translate(905px, 194px);
+  animation: christmas-team-crossing 62s linear infinite;
+  image-rendering: pixelated;
+}
+
+/* The first 32 seconds carry the whole team across the scene. They remain
+   beyond the right edge for the remaining 30 seconds of the cycle. */
+@keyframes christmas-team-crossing {
+  0% { transform: translate(-348px, 188px); }
+  25.80645% { transform: translate(914px, 194px); }
+  51.6129%, 100% { transform: translate(2176px, 185px); }
+}
+
+.christmas-stride { animation: christmas-team-stride .75s steps(6, end) infinite; }
+@keyframes christmas-team-stride {
+  from { transform: translateX(0); }
+  to { transform: translateX(-336px); }
+}
+
+/* Four driver-and-rein cels at 8 fps, held for 60, 2, 1, and 2 ticks. */
+.christmas-driving-poses { animation: christmas-rein-cue 8.125s steps(1, end) infinite; }
+@keyframes christmas-rein-cue {
+  0% { transform: translateX(0); }
+  92.307692% { transform: translateX(-340px); }
+  95.384615% { transform: translateX(-680px); }
+  96.923077% { transform: translateX(-1020px); }
+  100% { transform: translateX(0); }
+}

@@ -68,14 +68,17 @@ central flight remains visible in phone crops.
 
 ## Animated homepage scene
 
-`winter-background-animation.png` is a separate scenery plate prepared from the
-approved balanced illustration, with the snowman, flying team, grazing deer,
-and chimney smoke removed for the initial animation exploration. After live
-review, the user chose static Santa, deer, and snowman poses, with only blinking,
-snowfall, and chimney smoke animated. `ChristmasScene.jsx` therefore uses the
-original `winter-background-balanced-preview.png` as the full scene, covering
-only its stationary smoke with a softly masked patch of clear sky from the prepared
-plate. Snowfall and a bounded growing snowbank remain animated overlays.
+`ChristmasScene.jsx` uses the approved `winter-background-balanced-preview.png`
+as its base. Two soft masks bring in clean sky from `winter-background-animation.png`
+above the chimney and where the flying team was painted across the moon.
+The snowman blinks and the field deer are part of the original illustration.
+
+`ChristmasFlight.jsx` uses the [reindeer Pixelorama project and export](../../../../art/christmas/reindeer-flight/)
+and the [Santa driving cels](../../../../art/christmas/santa-driving/).
+`reindeer-team.png` contains the ordinary reindeer in the top row and the
+red-nosed leader below. The three animals start two poses apart. Each hand
+pose in `santa-driving.png` has a matching rein path from the mitten to
+the attachment point on each harness.
 
 - [Background preparation prompts and method](../../../../output/imagegen/christmas/winter-animation-background-prompts.md)
 - [Detailed scene with smooth moon](../../../../output/imagegen/christmas/winter-background-v6.png)
