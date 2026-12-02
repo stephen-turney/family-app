@@ -261,3 +261,9 @@ User-provided [green color swatch](christmas/background-green-reference.png).
 Use its exact color, `#213b33`, for the Christmas theme's page background only.
 Keep the existing light panel surfaces and use light headings directly on the
 green background.
+
+## Christmas present card shadows — December 1, 2026
+
+User-provided [present box shading screenshot](christmas/present-box-shading-reference.png).
+Remove the dark inset shading, pale bottom edge, and outer shadow from the
+Christmas user-selection present boxes, including on hover.
