@@ -1,0 +1,17 @@
+[Unit]
+Description=Check main and deploy Family App updates
+Wants=network-online.target
+After=network-online.target
+
+[Service]
+Type=oneshot
+User=ec2-user
+Group=ec2-user
+WorkingDirectory=/home/ec2-user/family-app
+Environment=HOME=/home/ec2-user
+Environment=NODE_OPTIONS=--max-old-space-size=1024
+ExecStart=/home/ec2-user/.local/bin/update-family-app
+TimeoutStartSec=20min
+Nice=10
+IOSchedulingClass=best-effort
+IOSchedulingPriority=7
