@@ -229,3 +229,10 @@ Replace the Christmas theme's blue top bar with the
 Use cream panels with cranberry serif lettering for the family name and the
 snowflake Settings control so the text stays readable against the knit motifs.
 The user requested removing the “Merry Christmas” greeting for now.
+
+## Christmas page background — December 1, 2026
+
+User-provided [green color swatch](christmas/background-green-reference.png).
+Use its exact color, `#213b33`, for the Christmas theme's page background only.
+Keep the existing light panel surfaces and use light headings directly on the
+green background.

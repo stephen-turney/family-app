@@ -16,7 +16,10 @@
   --radius: 10px;
 }
 
-:root[data-theme="christmas"] body { background: var(--bg); }
+:root[data-theme="christmas"] body { background: #213b33; }
+:root[data-theme="christmas"] .daynav-date,
+:root[data-theme="christmas"] .checklist-title,
+:root[data-theme="christmas"] .content > .grid > h1 { color: #fff8dd; }
 :root[data-theme="christmas"] .topbar {
   color: #fff8dd;
   background: #b92135 url('./assets/christmas/knit-red.svg') repeat center;
